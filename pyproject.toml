@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flex-mod-check"
+version = "0.1.0"
+description = "Check a made-up worksheet against the five-step Flex Modification waterfall."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["flex-modification", "mortgage", "waterfall", "servicing", "json", "decimal", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+flex-mod-check = "flex_mod_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/flex-mod-check"
+Repository = "https://github.com/bde-labs/flex-mod-check"
+Issues = "https://github.com/bde-labs/flex-mod-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["flex_mod_check*"]

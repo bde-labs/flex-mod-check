@@ -1,0 +1,64 @@
+{
+  "agency": "fannie",
+  "evaluation_date": "2026-11-20",
+  "delinquency_days": 90,
+  "loan_type": "fixed",
+  "contract_rate": "7.625",
+  "lifetime_cap": null,
+  "pre_mod_pi": "1820.00",
+  "pre_mod_upb": "250000.00",
+  "remaining_term_months": 335,
+  "arrears": [
+    {
+      "kind": "accrued_interest",
+      "amount": "6000.00",
+      "paid_to_third_party": false,
+      "paid_before_effective": false
+    },
+    {
+      "kind": "escrow_advance",
+      "amount": "1200.00",
+      "paid_to_third_party": true,
+      "paid_before_effective": true
+    },
+    {
+      "kind": "servicing_advance",
+      "amount": "300.00",
+      "paid_to_third_party": false,
+      "paid_before_effective": true
+    },
+    {
+      "kind": "late_fee",
+      "amount": "150.00",
+      "paid_to_third_party": false,
+      "paid_before_effective": false
+    }
+  ],
+  "property_value": "300000.00",
+  "valuation_date": "2026-06-01",
+  "mod_rate_table": [
+    {
+      "effective": "2026-10-15",
+      "rate": "6.875"
+    },
+    {
+      "effective": "2026-11-16",
+      "rate": "7.375"
+    }
+  ],
+  "stated": {
+    "capitalized_upb": "257350.00",
+    "rate": "7.500",
+    "term_months": 420,
+    "forborne": "32804.47",
+    "interest_bearing_upb": "224395.53",
+    "new_pi": "1455.99",
+    "steps_applied": [
+      "capitalize",
+      "set_rate",
+      "rate_reduction",
+      "term_extension",
+      "forbearance"
+    ]
+  }
+}
